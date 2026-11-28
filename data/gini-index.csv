@@ -52,6 +52,7 @@ Argentina,ARG,2020,42.7
 Argentina,ARG,2021,42.4
 Argentina,ARG,2022,40.7
 Argentina,ARG,2023,42.4
+Argentina,ARG,2024,42.4
 Armenia,ARM,1996,44.4
 Armenia,ARM,1999,36.2
 Armenia,ARM,2001,35.4
@@ -77,6 +78,7 @@ Armenia,ARM,2020,25.1
 Armenia,ARM,2021,27.9
 Armenia,ARM,2022,27.9
 Armenia,ARM,2023,27.2
+Armenia,ARM,2024,27.4
 Australia,AUS,1981,31.3
 Australia,AUS,1985,32.5
 Australia,AUS,1989,33.2
@@ -89,6 +91,7 @@ Australia,AUS,2010,34.7
 Australia,AUS,2014,34.4
 Australia,AUS,2016,33.7
 Australia,AUS,2018,34.3
+Australia,AUS,2020,33.8
 Austria,AUT,1994,30.8
 Austria,AUT,1995,29.9
 Austria,AUT,1996,29.3
@@ -116,6 +119,7 @@ Austria,AUT,2019,30.2
 Austria,AUT,2020,29.8
 Austria,AUT,2021,30.7
 Austria,AUT,2022,30.9
+Austria,AUT,2023,31.2
 Azerbaijan,AZE,1995,34.6
 Azerbaijan,AZE,2001,36.5
 Azerbaijan,AZE,2002,25.3
@@ -131,7 +135,7 @@ Bangladesh,BGD,2000,33.4
 Bangladesh,BGD,2005,33.2
 Bangladesh,BGD,2010,32.1
 Bangladesh,BGD,2016,32.4
-Bangladesh,BGD,2022,33.4
+Bangladesh,BGD,2022,30.9
 Barbados,BRB,2016,34.1
 Belarus,BLR,1993,21.6
 Belarus,BLR,1995,28.7
@@ -184,6 +188,7 @@ Belgium,BEL,2019,27.2
 Belgium,BEL,2020,26
 Belgium,BEL,2021,26.6
 Belgium,BEL,2022,26.4
+Belgium,BEL,2023,26.8
 Belize,BLZ,1993,60.2
 Belize,BLZ,1994,60.9
 Belize,BLZ,1995,57.5
@@ -228,10 +233,13 @@ Bolivia,BOL,2020,43.6
 Bolivia,BOL,2021,40.9
 Bolivia,BOL,2022,41.2
 Bolivia,BOL,2023,42.1
+Bolivia,BOL,2024,40.9
 Bosnia and Herzegovina,BIH,2001,30
 Bosnia and Herzegovina,BIH,2004,34
-Bosnia and Herzegovina,BIH,2007,33.1
-Bosnia and Herzegovina,BIH,2011,33
+Bosnia and Herzegovina,BIH,2007,34.3
+Bosnia and Herzegovina,BIH,2011,33.3
+Bosnia and Herzegovina,BIH,2015,32.9
+Bosnia and Herzegovina,BIH,2021,30.3
 Botswana,BWA,1985,54.2
 Botswana,BWA,1993,60.1
 Botswana,BWA,2002,61.5
@@ -266,16 +274,17 @@ Brazil,BRA,2009,53.7
 Brazil,BRA,2011,52.9
 Brazil,BRA,2012,53.4
 Brazil,BRA,2013,52.7
-Brazil,BRA,2014,52
+Brazil,BRA,2014,52.1
 Brazil,BRA,2015,51.9
 Brazil,BRA,2016,53.4
 Brazil,BRA,2017,53.3
 Brazil,BRA,2018,53.9
 Brazil,BRA,2019,53.5
-Brazil,BRA,2020,48.9
+Brazil,BRA,2020,48.8
 Brazil,BRA,2021,52.9
-Brazil,BRA,2022,52
-Brazil,BRA,2023,51.6
+Brazil,BRA,2022,51.9
+Brazil,BRA,2023,51.5
+Brazil,BRA,2024,50.3
 Bulgaria,BGR,1989,23.4
 Bulgaria,BGR,1992,30.7
 Bulgaria,BGR,1994,24.3
@@ -300,6 +309,7 @@ Bulgaria,BGR,2019,40.3
 Bulgaria,BGR,2020,40.5
 Bulgaria,BGR,2021,39
 Bulgaria,BGR,2022,38.2
+Bulgaria,BGR,2023,39.5
 Burkina Faso,BFA,1994,48
 Burkina Faso,BFA,1998,49.9
 Burkina Faso,BFA,2003,43.3
@@ -362,8 +372,10 @@ Canada,CAN,2015,33.7
 Canada,CAN,2016,32.7
 Canada,CAN,2017,33.3
 Canada,CAN,2018,32.5
-Canada,CAN,2019,31.7
+Canada,CAN,2019,31.8
 Canada,CAN,2020,29.9
+Canada,CAN,2021,31.1
+Canada,CAN,2022,31.5
 Central African Republic,CAF,1992,59.7
 Central African Republic,CAF,2008,56.2
 Central African Republic,CAF,2021,43
@@ -386,29 +398,31 @@ Chile,CHL,2013,46.8
 Chile,CHL,2015,45.3
 Chile,CHL,2017,45.3
 Chile,CHL,2020,47
-Chile,CHL,2022,43
+Chile,CHL,2022,43.2
+Chile,CHL,2024,43
 China,CHN,1981,28.2
 China,CHN,1984,27.1
-China,CHN,1987,29.4
+China,CHN,1987,29.3
 China,CHN,1990,32.2
-China,CHN,1993,33.9
+China,CHN,1993,33.8
 China,CHN,1996,35.2
 China,CHN,1999,38.7
 China,CHN,2002,42
 China,CHN,2005,40.9
-China,CHN,2008,43
+China,CHN,2008,42.9
 China,CHN,2010,43.7
-China,CHN,2011,42.4
-China,CHN,2012,42.2
+China,CHN,2011,42.3
+China,CHN,2012,42.1
 China,CHN,2013,39.7
 China,CHN,2014,39.2
 China,CHN,2015,38.6
 China,CHN,2016,38.5
-China,CHN,2017,39.1
+China,CHN,2017,39
 China,CHN,2018,38.5
 China,CHN,2019,38.2
 China,CHN,2020,37.1
-China,CHN,2021,35.7
+China,CHN,2021,35.8
+China,CHN,2022,36
 Colombia,COL,1980,55.1
 Colombia,COL,1988,53.1
 Colombia,COL,1989,52.8
@@ -422,24 +436,27 @@ Colombia,COL,2002,56
 Colombia,COL,2003,53.6
 Colombia,COL,2004,55
 Colombia,COL,2005,53.9
-Colombia,COL,2008,55.3
-Colombia,COL,2009,54.3
-Colombia,COL,2010,54.6
-Colombia,COL,2011,53.5
-Colombia,COL,2012,52.6
-Colombia,COL,2013,52.6
-Colombia,COL,2014,52.5
-Colombia,COL,2015,51
-Colombia,COL,2016,50.6
-Colombia,COL,2017,49.7
-Colombia,COL,2018,50.4
-Colombia,COL,2019,51.3
-Colombia,COL,2020,53.5
+Colombia,COL,2008,55
+Colombia,COL,2009,54.1
+Colombia,COL,2010,54.4
+Colombia,COL,2011,53.3
+Colombia,COL,2012,53.6
+Colombia,COL,2013,53.5
+Colombia,COL,2014,53.6
+Colombia,COL,2015,52
+Colombia,COL,2016,51.7
+Colombia,COL,2017,50.9
+Colombia,COL,2018,51.6
+Colombia,COL,2019,52.5
+Colombia,COL,2020,54.4
 Colombia,COL,2021,55.1
 Colombia,COL,2022,54.8
-Colombia,COL,2023,53.9
+Colombia,COL,2023,54.6
+Colombia,COL,2024,54.4
 Comoros,COM,2004,55.9
 Comoros,COM,2014,45.3
+Comoros,COM,2020,34.2
+Comoros,COM,2024,30.3
 "Congo, Dem. Rep.",COD,2004,41.6
 "Congo, Dem. Rep.",COD,2012,42.1
 "Congo, Dem. Rep.",COD,2020,44.7
@@ -483,6 +500,7 @@ Costa Rica,CRI,2021,48.7
 Costa Rica,CRI,2022,47.2
 Costa Rica,CRI,2023,46.7
 Costa Rica,CRI,2024,45.8
+Costa Rica,CRI,2025,45.5
 Cote d'Ivoire,CIV,1985,45.5
 Cote d'Ivoire,CIV,1986,38
 Cote d'Ivoire,CIV,1987,40.5
@@ -516,6 +534,7 @@ Croatia,HRV,2019,28.9
 Croatia,HRV,2020,29.5
 Croatia,HRV,2021,28.9
 Croatia,HRV,2022,30
+Croatia,HRV,2023,30.1
 Cyprus,CYP,2004,30.1
 Cyprus,CYP,2005,30.3
 Cyprus,CYP,2006,31.1
@@ -535,6 +554,7 @@ Cyprus,CYP,2019,31.2
 Cyprus,CYP,2020,31.7
 Cyprus,CYP,2021,31.3
 Cyprus,CYP,2022,31.5
+Cyprus,CYP,2023,31.8
 Czechia,CZE,1992,20.7
 Czechia,CZE,1993,26.6
 Czechia,CZE,1996,25.8
@@ -558,6 +578,7 @@ Czechia,CZE,2019,25.3
 Czechia,CZE,2020,26.2
 Czechia,CZE,2021,26.2
 Czechia,CZE,2022,25.9
+Czechia,CZE,2023,25.7
 Denmark,DNK,1987,26.2
 Denmark,DNK,1992,24.7
 Denmark,DNK,1995,23
@@ -582,6 +603,7 @@ Denmark,DNK,2019,27.7
 Denmark,DNK,2020,27.5
 Denmark,DNK,2021,28.3
 Denmark,DNK,2022,29.3
+Denmark,DNK,2023,29.9
 Djibouti,DJI,2002,40
 Djibouti,DJI,2012,45.1
 Djibouti,DJI,2013,44.1
@@ -615,6 +637,7 @@ Dominican Republic,DOM,2020,39.6
 Dominican Republic,DOM,2021,38.5
 Dominican Republic,DOM,2022,37
 Dominican Republic,DOM,2023,38.4
+Dominican Republic,DOM,2024,39
 Ecuador,ECU,1987,50.5
 Ecuador,ECU,1994,53.3
 Ecuador,ECU,1995,50.8
@@ -624,7 +647,7 @@ Ecuador,ECU,2000,56.3
 Ecuador,ECU,2003,53.5
 Ecuador,ECU,2004,53.9
 Ecuador,ECU,2005,53.1
-Ecuador,ECU,2006,52.2
+Ecuador,ECU,2006,52.3
 Ecuador,ECU,2007,53.4
 Ecuador,ECU,2008,49.8
 Ecuador,ECU,2009,48.5
@@ -642,6 +665,8 @@ Ecuador,ECU,2020,47.3
 Ecuador,ECU,2021,45.8
 Ecuador,ECU,2022,45.5
 Ecuador,ECU,2023,44.6
+Ecuador,ECU,2024,45.2
+Ecuador,ECU,2025,45.9
 "Egypt, Arab Rep.",EGY,1990,32
 "Egypt, Arab Rep.",EGY,1995,30.1
 "Egypt, Arab Rep.",EGY,1999,30.8
@@ -709,6 +734,7 @@ Estonia,EST,2019,30.8
 Estonia,EST,2020,30.7
 Estonia,EST,2021,31.8
 Estonia,EST,2022,32.3
+Estonia,EST,2023,30.7
 Eswatini,SWZ,1994,58.7
 Eswatini,SWZ,2000,53.1
 Eswatini,SWZ,2009,51.4
@@ -747,6 +773,7 @@ Finland,FIN,2019,27.7
 Finland,FIN,2020,27.1
 Finland,FIN,2021,27.7
 Finland,FIN,2022,27.9
+Finland,FIN,2023,27.4
 France,FRA,1970,37.1
 France,FRA,1975,35.9
 France,FRA,1979,34
@@ -779,6 +806,7 @@ France,FRA,2019,31.2
 France,FRA,2020,30.7
 France,FRA,2021,31.5
 France,FRA,2022,31.2
+France,FRA,2023,31.8
 Gabon,GAB,2005,42.2
 Gabon,GAB,2017,38
 "Gambia, The",GMB,1998,48.3
@@ -814,36 +842,39 @@ Georgia,GEO,2020,34.5
 Georgia,GEO,2021,34.2
 Georgia,GEO,2022,33.5
 Georgia,GEO,2023,34.8
-Germany,DEU,1991,29.5
-Germany,DEU,1992,29.1
-Germany,DEU,1993,28.6
-Germany,DEU,1994,29.2
-Germany,DEU,1995,28.8
-Germany,DEU,1996,28
+Georgia,GEO,2024,33.9
+Germany,DEU,1991,29.3
+Germany,DEU,1992,29
+Germany,DEU,1993,28.4
+Germany,DEU,1994,29.1
+Germany,DEU,1995,28.7
+Germany,DEU,1996,28.3
 Germany,DEU,1997,28.2
-Germany,DEU,1998,28.3
+Germany,DEU,1998,28.1
 Germany,DEU,1999,29
-Germany,DEU,2000,28.9
+Germany,DEU,2000,28.7
 Germany,DEU,2001,29.9
-Germany,DEU,2002,29.8
-Germany,DEU,2003,29.8
-Germany,DEU,2004,30.2
-Germany,DEU,2005,31.7
+Germany,DEU,2002,29.9
+Germany,DEU,2003,29.9
+Germany,DEU,2004,30.1
+Germany,DEU,2005,31.6
 Germany,DEU,2006,31
 Germany,DEU,2007,31.2
-Germany,DEU,2008,30.8
-Germany,DEU,2009,30.5
+Germany,DEU,2008,30.6
+Germany,DEU,2009,30.4
 Germany,DEU,2010,30.2
-Germany,DEU,2011,30.6
-Germany,DEU,2012,31.1
-Germany,DEU,2013,31.5
+Germany,DEU,2011,30.4
+Germany,DEU,2012,30.9
+Germany,DEU,2013,31.4
 Germany,DEU,2014,30.8
-Germany,DEU,2015,31.7
-Germany,DEU,2016,31.4
+Germany,DEU,2015,31.4
+Germany,DEU,2016,31.3
 Germany,DEU,2017,31.3
 Germany,DEU,2018,31.9
-Germany,DEU,2019,31.8
-Germany,DEU,2020,32.4
+Germany,DEU,2019,32.2
+Germany,DEU,2020,32.5
+Germany,DEU,2021,33.6
+Germany,DEU,2022,33.7
 Ghana,GHA,1987,35.3
 Ghana,GHA,1988,36
 Ghana,GHA,1991,38.4
@@ -851,8 +882,9 @@ Ghana,GHA,1998,40.1
 Ghana,GHA,2005,42.8
 Ghana,GHA,2012,42.4
 Ghana,GHA,2016,43.5
-Greece,GRC,1995,37
-Greece,GRC,2000,34.2
+Greece,GRC,1995,36.5
+Greece,GRC,2000,34.4
+Greece,GRC,2002,35.5
 Greece,GRC,2003,32.8
 Greece,GRC,2004,33.6
 Greece,GRC,2005,34.6
@@ -873,6 +905,7 @@ Greece,GRC,2019,33.1
 Greece,GRC,2020,33.6
 Greece,GRC,2021,32.9
 Greece,GRC,2022,33.4
+Greece,GRC,2023,33.4
 Grenada,GRD,2018,43.8
 Guatemala,GTM,1986,54.1
 Guatemala,GTM,1989,58.8
@@ -928,6 +961,7 @@ Honduras,HND,2017,49.4
 Honduras,HND,2018,48.9
 Honduras,HND,2019,48.2
 Honduras,HND,2023,46.8
+Honduras,HND,2024,45.7
 Hungary,HUN,1987,20.9
 Hungary,HUN,1989,25
 Hungary,HUN,1991,29.6
@@ -953,11 +987,6 @@ Hungary,HUN,2014,30.9
 Hungary,HUN,2015,30.4
 Hungary,HUN,2016,30.3
 Hungary,HUN,2017,30.6
-Hungary,HUN,2018,29.6
-Hungary,HUN,2019,30
-Hungary,HUN,2020,29.7
-Hungary,HUN,2021,29.2
-Hungary,HUN,2022,30.2
 Iceland,ISL,2003,26.8
 Iceland,ISL,2004,28
 Iceland,ISL,2005,29
@@ -974,6 +1003,7 @@ Iceland,ISL,2015,26.8
 Iceland,ISL,2016,27.2
 Iceland,ISL,2017,26.1
 Iceland,ISL,2018,26.6
+Iceland,ISL,2019,26.8
 India,IND,1977,29.7
 India,IND,1983,27.2
 India,IND,1987,27.5
@@ -982,6 +1012,7 @@ India,IND,2004,27.7
 India,IND,2009,27.8
 India,IND,2011,28.8
 India,IND,2022,25.5
+India,IND,2023,23
 Indonesia,IDN,1984,32.3
 Indonesia,IDN,1987,30.4
 Indonesia,IDN,1990,31.1
@@ -1014,6 +1045,7 @@ Indonesia,IDN,2021,35.5
 Indonesia,IDN,2022,35.5
 Indonesia,IDN,2023,36.1
 Indonesia,IDN,2024,34.9
+Indonesia,IDN,2025,34.4
 "Iran, Islamic Rep.",IRN,1986,47.4
 "Iran, Islamic Rep.",IRN,1990,43.6
 "Iran, Islamic Rep.",IRN,1994,43
@@ -1063,6 +1095,7 @@ Ireland,IRL,2019,30.3
 Ireland,IRL,2020,29.2
 Ireland,IRL,2021,29.4
 Ireland,IRL,2022,29.9
+Ireland,IRL,2023,29
 Israel,ISR,1979,36.3
 Israel,ISR,1986,36.5
 Israel,ISR,1992,35.5
@@ -1077,7 +1110,7 @@ Israel,ISR,2007,41.1
 Israel,ISR,2008,41.6
 Israel,ISR,2009,42.6
 Israel,ISR,2010,42.6
-Israel,ISR,2011,41.4
+Israel,ISR,2011,41.5
 Israel,ISR,2012,41.3
 Israel,ISR,2013,39.9
 Israel,ISR,2014,39.8
@@ -1088,6 +1121,7 @@ Israel,ISR,2018,38.6
 Israel,ISR,2019,38.3
 Israel,ISR,2020,37.8
 Israel,ISR,2021,37.9
+Israel,ISR,2022,38.3
 Italy,ITA,1977,34
 Italy,ITA,1978,33.3
 Italy,ITA,1979,33.3
@@ -1099,7 +1133,7 @@ Italy,ITA,1984,31.3
 Italy,ITA,1986,31.2
 Italy,ITA,1987,34.2
 Italy,ITA,1989,32.1
-Italy,ITA,1991,31
+Italy,ITA,1991,31.1
 Italy,ITA,1993,35.1
 Italy,ITA,1995,35.2
 Italy,ITA,1998,36.7
@@ -1125,6 +1159,7 @@ Italy,ITA,2019,34.6
 Italy,ITA,2020,35.2
 Italy,ITA,2021,34.8
 Italy,ITA,2022,33.7
+Italy,ITA,2023,34.3
 Jamaica,JAM,1988,43.2
 Jamaica,JAM,1990,41.1
 Jamaica,JAM,1993,35.7
@@ -1184,8 +1219,10 @@ Kenya,KEN,2005,46.4
 Kenya,KEN,2015,40.8
 Kenya,KEN,2020,36.2
 Kenya,KEN,2021,38.7
+Kenya,KEN,2022,38.5
 Kiribati,KIR,2006,37
 Kiribati,KIR,2019,27.8
+Kiribati,KIR,2023,24.7
 "Korea, Rep.",KOR,2006,31.7
 "Korea, Rep.",KOR,2008,32.3
 "Korea, Rep.",KOR,2010,32
@@ -1213,6 +1250,7 @@ Kosovo,XKX,2018,44.6
 Kosovo,XKX,2019,40.2
 Kosovo,XKX,2020,57.4
 Kosovo,XKX,2021,49.4
+Kosovo,XKX,2022,38.3
 Kyrgyz Republic,KGZ,1998,46.3
 Kyrgyz Republic,KGZ,2000,31
 Kyrgyz Republic,KGZ,2001,30.2
@@ -1237,12 +1275,15 @@ Kyrgyz Republic,KGZ,2019,29.7
 Kyrgyz Republic,KGZ,2020,29
 Kyrgyz Republic,KGZ,2021,28.8
 Kyrgyz Republic,KGZ,2022,26.4
+Kyrgyz Republic,KGZ,2023,27.2
+Kyrgyz Republic,KGZ,2024,27.5
 Lao PDR,LAO,1992,34.3
 Lao PDR,LAO,1997,34.9
 Lao PDR,LAO,2002,32.6
 Lao PDR,LAO,2007,35.4
 Lao PDR,LAO,2012,36
 Lao PDR,LAO,2018,38.8
+Lao PDR,LAO,2024,34.7
 Latvia,LVA,1993,27
 Latvia,LVA,1995,31
 Latvia,LVA,1996,31.6
@@ -1269,7 +1310,9 @@ Latvia,LVA,2019,34.5
 Latvia,LVA,2020,35.7
 Latvia,LVA,2021,34.3
 Latvia,LVA,2022,33.7
+Latvia,LVA,2023,34
 Lebanon,LBN,2011,31.8
+Lebanon,LBN,2022,35.5
 Lesotho,LSO,1986,56
 Lesotho,LSO,1994,63
 Lesotho,LSO,2002,51.2
@@ -1304,6 +1347,7 @@ Lithuania,LTU,2019,35.3
 Lithuania,LTU,2020,36
 Lithuania,LTU,2021,36.7
 Lithuania,LTU,2022,36.6
+Lithuania,LTU,2023,36
 Luxembourg,LUX,1985,26.3
 Luxembourg,LUX,1986,28.1
 Luxembourg,LUX,1987,29.5
@@ -1313,12 +1357,12 @@ Luxembourg,LUX,1990,27.7
 Luxembourg,LUX,1991,27.2
 Luxembourg,LUX,1992,27.3
 Luxembourg,LUX,1993,27
-Luxembourg,LUX,1994,28.1
+Luxembourg,LUX,1994,28.2
 Luxembourg,LUX,1995,28.3
-Luxembourg,LUX,1996,29
+Luxembourg,LUX,1996,29.1
 Luxembourg,LUX,1997,29.6
 Luxembourg,LUX,1998,30.6
-Luxembourg,LUX,1999,30
+Luxembourg,LUX,1999,30.1
 Luxembourg,LUX,2000,30.1
 Luxembourg,LUX,2001,30.9
 Luxembourg,LUX,2002,31.1
@@ -1342,6 +1386,7 @@ Luxembourg,LUX,2019,34.2
 Luxembourg,LUX,2020,33.4
 Luxembourg,LUX,2021,32.7
 Luxembourg,LUX,2022,34.1
+Luxembourg,LUX,2023,33.6
 Madagascar,MDG,1980,46.8
 Madagascar,MDG,1993,45.2
 Madagascar,MDG,1997,39.4
@@ -1349,7 +1394,8 @@ Madagascar,MDG,1999,38.6
 Madagascar,MDG,2001,47.4
 Madagascar,MDG,2005,39.9
 Madagascar,MDG,2010,42.4
-Madagascar,MDG,2012,42.5
+Madagascar,MDG,2012,42.6
+Madagascar,MDG,2021,36.8
 Malawi,MWI,1997,65.8
 Malawi,MWI,2004,39.9
 Malawi,MWI,2010,45.5
@@ -1364,7 +1410,7 @@ Malaysia,MYS,1997,49.1
 Malaysia,MYS,2003,46.4
 Malaysia,MYS,2006,44.8
 Malaysia,MYS,2008,45.5
-Malaysia,MYS,2011,43.9
+Malaysia,MYS,2011,43.6
 Malaysia,MYS,2013,41.3
 Malaysia,MYS,2015,41.1
 Malaysia,MYS,2018,41.2
@@ -1396,6 +1442,7 @@ Malta,MLT,2019,31
 Malta,MLT,2020,31.4
 Malta,MLT,2021,31.6
 Malta,MLT,2022,34.6
+Malta,MLT,2023,31.8
 Marshall Islands,MHL,2019,35.5
 Mauritania,MRT,1987,43.9
 Mauritania,MRT,1993,49.5
@@ -1427,6 +1474,7 @@ Mexico,MEX,2016,46.9
 Mexico,MEX,2018,46
 Mexico,MEX,2020,44.6
 Mexico,MEX,2022,43.5
+Mexico,MEX,2024,42.6
 "Micronesia, Fed. Sts.",FSM,2005,42.4
 "Micronesia, Fed. Sts.",FSM,2013,40.1
 Moldova,MDA,1997,36.9
@@ -1452,8 +1500,11 @@ Moldova,MDA,2016,26.3
 Moldova,MDA,2017,25.9
 Moldova,MDA,2018,25.7
 Moldova,MDA,2019,26
+Moldova,MDA,2020,25
 Moldova,MDA,2021,25.7
 Moldova,MDA,2022,25.9
+Moldova,MDA,2023,26.8
+Moldova,MDA,2024,26.8
 Mongolia,MNG,1995,33.2
 Mongolia,MNG,1998,30.3
 Mongolia,MNG,2002,32.9
@@ -1492,14 +1543,15 @@ Mozambique,MOZ,1996,53.3
 Mozambique,MOZ,2002,46.9
 Mozambique,MOZ,2008,45.5
 Mozambique,MOZ,2014,54
-Mozambique,MOZ,2019,50.3
+Mozambique,MOZ,2019,50.7
+Mozambique,MOZ,2022,49.6
 Myanmar,MMR,2015,38.1
 Myanmar,MMR,2017,30.7
 Namibia,NAM,1993,71.1
 Namibia,NAM,2003,63.3
 Namibia,NAM,2009,61
 Namibia,NAM,2015,59.1
-Nauru,NRU,2012,32.4
+Naoero,NRU,2012,32.4
 Nepal,NPL,1984,30.1
 Nepal,NPL,1995,35.2
 Nepal,NPL,2003,43.8
@@ -1550,6 +1602,7 @@ Nigeria,NGA,2010,35.7
 Nigeria,NGA,2012,35.5
 Nigeria,NGA,2015,35.9
 Nigeria,NGA,2018,35.1
+Nigeria,NGA,2022,33.9
 North Macedonia,MKD,1998,28.1
 North Macedonia,MKD,2000,34.3
 North Macedonia,MKD,2002,38.5
@@ -1594,6 +1647,7 @@ Norway,NOR,2019,27.7
 Norway,NOR,2020,28.4
 Norway,NOR,2021,29.1
 Norway,NOR,2022,26.9
+Norway,NOR,2023,26.5
 Pakistan,PAK,1987,33.3
 Pakistan,PAK,1990,33.2
 Pakistan,PAK,1996,28.7
@@ -1607,6 +1661,7 @@ Pakistan,PAK,2011,29.7
 Pakistan,PAK,2013,29.5
 Pakistan,PAK,2015,31.3
 Pakistan,PAK,2018,29.6
+Pakistan,PAK,2024,33.5
 Panama,PAN,1979,48.7
 Panama,PAN,1989,58.5
 Panama,PAN,1991,58
@@ -1636,6 +1691,7 @@ Panama,PAN,2018,49.2
 Panama,PAN,2019,49.8
 Panama,PAN,2021,50.9
 Panama,PAN,2023,48.9
+Panama,PAN,2024,49.7
 Papua New Guinea,PNG,1996,45.8
 Papua New Guinea,PNG,2009,41.9
 Paraguay,PRY,1990,40.8
@@ -1663,8 +1719,9 @@ Paraguay,PRY,2018,46
 Paraguay,PRY,2019,45.7
 Paraguay,PRY,2020,43.5
 Paraguay,PRY,2021,42.9
-Paraguay,PRY,2022,44.8
-Paraguay,PRY,2023,44.4
+Paraguay,PRY,2022,44.6
+Paraguay,PRY,2023,44.2
+Paraguay,PRY,2024,44.2
 Peru,PER,1985,45.6
 Peru,PER,1994,44
 Peru,PER,1997,53.3
@@ -1694,6 +1751,7 @@ Peru,PER,2020,43.7
 Peru,PER,2021,40.1
 Peru,PER,2022,40.3
 Peru,PER,2023,40.7
+Peru,PER,2024,40.1
 Philippines,PHL,1985,41
 Philippines,PHL,1988,40.7
 Philippines,PHL,1991,43.8
@@ -1741,6 +1799,7 @@ Poland,POL,2019,28.8
 Poland,POL,2020,28.5
 Poland,POL,2021,28.5
 Poland,POL,2022,28.9
+Poland,POL,2023,28.5
 Portugal,PRT,2003,38.8
 Portugal,PRT,2004,38.9
 Portugal,PRT,2005,38.5
@@ -1761,6 +1820,7 @@ Portugal,PRT,2019,32.8
 Portugal,PRT,2020,34.7
 Portugal,PRT,2021,34.6
 Portugal,PRT,2022,36.3
+Portugal,PRT,2023,33.9
 Qatar,QAT,2017,35.1
 Romania,ROU,1989,23.3
 Romania,ROU,1992,25.5
@@ -1792,6 +1852,7 @@ Romania,ROU,2019,34.8
 Romania,ROU,2020,34.6
 Romania,ROU,2021,33.9
 Romania,ROU,2022,32.3
+Romania,ROU,2023,29.8
 Russian Federation,RUS,1993,45.4
 Russian Federation,RUS,1996,46.1
 Russian Federation,RUS,1997,38.4
@@ -1819,11 +1880,14 @@ Russian Federation,RUS,2018,35.3
 Russian Federation,RUS,2019,35.7
 Russian Federation,RUS,2020,33.7
 Russian Federation,RUS,2021,35.1
+Russian Federation,RUS,2022,33.9
+Russian Federation,RUS,2023,33
 Rwanda,RWA,2000,48.5
 Rwanda,RWA,2005,52
 Rwanda,RWA,2010,47.2
 Rwanda,RWA,2013,45.1
 Rwanda,RWA,2016,43.7
+Rwanda,RWA,2023,39.4
 Samoa,WSM,2002,40.7
 Samoa,WSM,2008,42
 Samoa,WSM,2013,38.7
@@ -1857,6 +1921,7 @@ Serbia,SRB,2019,34.5
 Serbia,SRB,2020,35
 Serbia,SRB,2021,33.1
 Serbia,SRB,2022,32.8
+Serbia,SRB,2023,32.8
 Seychelles,SYC,1999,42.8
 Seychelles,SYC,2006,42.8
 Seychelles,SYC,2013,46.8
@@ -1885,6 +1950,7 @@ Slovak Republic,SVK,2019,23.2
 Slovak Republic,SVK,2020,24.2
 Slovak Republic,SVK,2021,24.1
 Slovak Republic,SVK,2022,24.1
+Slovak Republic,SVK,2023,23.8
 Slovenia,SVN,1987,23.6
 Slovenia,SVN,1993,29.1
 Slovenia,SVN,1997,24.1
@@ -1911,14 +1977,16 @@ Slovenia,SVN,2019,24.4
 Slovenia,SVN,2020,24
 Slovenia,SVN,2021,24.3
 Slovenia,SVN,2022,24.3
+Slovenia,SVN,2023,24.7
 Solomon Islands,SLB,2005,46.1
 Solomon Islands,SLB,2012,37.1
 South Africa,ZAF,1993,59.3
 South Africa,ZAF,2000,57.8
-South Africa,ZAF,2005,64.8
-South Africa,ZAF,2008,63
-South Africa,ZAF,2010,63.4
-South Africa,ZAF,2014,63
+South Africa,ZAF,2005,65
+South Africa,ZAF,2008,62.5
+South Africa,ZAF,2010,60.9
+South Africa,ZAF,2014,59.6
+South Africa,ZAF,2022,54.1
 South Sudan,SSD,2009,46.3
 South Sudan,SSD,2016,44
 Spain,ESP,1980,34.5
@@ -1952,6 +2020,7 @@ Spain,ESP,2019,34.3
 Spain,ESP,2020,34.9
 Spain,ESP,2021,33.9
 Spain,ESP,2022,33.6
+Spain,ESP,2023,33.4
 Sri Lanka,LKA,1985,32.5
 Sri Lanka,LKA,1990,32.4
 Sri Lanka,LKA,1995,35.4
@@ -1995,6 +2064,7 @@ Sweden,SWE,2019,29.3
 Sweden,SWE,2020,28.9
 Sweden,SWE,2021,29.8
 Sweden,SWE,2022,31.6
+Sweden,SWE,2023,29.3
 Switzerland,CHE,1982,36
 Switzerland,CHE,1992,33.9
 Switzerland,CHE,2000,33.4
@@ -2016,17 +2086,23 @@ Switzerland,CHE,2018,33.1
 Switzerland,CHE,2019,34
 Switzerland,CHE,2020,33.7
 Switzerland,CHE,2021,33.8
+Switzerland,CHE,2022,33.8
+Switzerland,CHE,2023,33.5
 Syrian Arab Republic,SYR,1996,35.2
 Syrian Arab Republic,SYR,2003,37.5
 Syrian Arab Republic,SYR,2006,40.1
 Syrian Arab Republic,SYR,2009,40.4
-Syrian Arab Republic,SYR,2022,26.6
+Syrian Arab Republic,SYR,2022,26.4
 Tajikistan,TJK,1999,29.5
 Tajikistan,TJK,2003,32.7
 Tajikistan,TJK,2004,33.6
 Tajikistan,TJK,2007,32.2
 Tajikistan,TJK,2009,30.8
 Tajikistan,TJK,2015,34
+Tajikistan,TJK,2021,32.4
+Tajikistan,TJK,2022,39.5
+Tajikistan,TJK,2023,38
+Tajikistan,TJK,2024,36.1
 Tanzania,TZA,1991,35.3
 Tanzania,TZA,2000,37.3
 Tanzania,TZA,2007,40.3
@@ -2061,6 +2137,7 @@ Thailand,THA,2020,35
 Thailand,THA,2021,34.9
 Thailand,THA,2022,34.3
 Thailand,THA,2023,33.5
+Thailand,THA,2024,33.3
 Timor-Leste,TLS,2001,35.9
 Timor-Leste,TLS,2007,27.8
 Timor-Leste,TLS,2014,28.7
@@ -2106,6 +2183,7 @@ Turkiye,TUR,2019,43.8
 Turkiye,TUR,2020,43
 Turkiye,TUR,2021,44.4
 Turkiye,TUR,2022,44.5
+Turkiye,TUR,2023,43.7
 Turkmenistan,TKM,1998,40.8
 Tuvalu,TUV,2010,39.1
 Uganda,UGA,1989,44.4
@@ -2118,6 +2196,7 @@ Uganda,UGA,2009,44.2
 Uganda,UGA,2012,41
 Uganda,UGA,2016,42.8
 Uganda,UGA,2019,42.7
+Uganda,UGA,2023,38.2
 Ukraine,UKR,1992,29.7
 Ukraine,UKR,1993,28.9
 Ukraine,UKR,1995,39.2
@@ -2176,7 +2255,7 @@ United Kingdom,GBR,1996,35.3
 United Kingdom,GBR,1997,35.7
 United Kingdom,GBR,1998,36.6
 United Kingdom,GBR,1999,36.8
-United Kingdom,GBR,2000,38.8
+United Kingdom,GBR,2000,38.9
 United Kingdom,GBR,2001,37.1
 United Kingdom,GBR,2002,35.1
 United Kingdom,GBR,2003,34.9
@@ -2196,7 +2275,7 @@ United Kingdom,GBR,2016,33.1
 United Kingdom,GBR,2017,32.6
 United Kingdom,GBR,2018,33.7
 United Kingdom,GBR,2019,32.8
-United Kingdom,GBR,2020,32.6
+United Kingdom,GBR,2020,32.7
 United Kingdom,GBR,2021,32.4
 United States,USA,1963,36.7
 United States,USA,1964,37.4
@@ -2210,7 +2289,7 @@ United States,USA,1971,36.9
 United States,USA,1972,36.7
 United States,USA,1973,36.1
 United States,USA,1974,35.5
-United States,USA,1975,35.6
+United States,USA,1975,35.7
 United States,USA,1976,35.6
 United States,USA,1977,35.5
 United States,USA,1978,34.8
@@ -2244,7 +2323,7 @@ United States,USA,2005,41.3
 United States,USA,2006,41.7
 United States,USA,2007,41.1
 United States,USA,2008,41.1
-United States,USA,2009,40.8
+United States,USA,2009,40.9
 United States,USA,2010,40.2
 United States,USA,2011,41.2
 United States,USA,2012,41.2
@@ -2259,6 +2338,7 @@ United States,USA,2020,40
 United States,USA,2021,39.7
 United States,USA,2022,41.7
 United States,USA,2023,41.8
+United States,USA,2024,41.8
 Uruguay,URY,1981,43.6
 Uruguay,URY,1989,42.4
 Uruguay,URY,1992,41.5
@@ -2266,7 +2346,7 @@ Uruguay,URY,1995,40.9
 Uruguay,URY,1996,40.8
 Uruguay,URY,1997,41.5
 Uruguay,URY,1998,42.5
-Uruguay,URY,2000,42.9
+Uruguay,URY,2000,43.4
 Uruguay,URY,2001,45
 Uruguay,URY,2002,45.5
 Uruguay,URY,2003,45
@@ -2290,6 +2370,7 @@ Uruguay,URY,2020,40.2
 Uruguay,URY,2021,40.8
 Uruguay,URY,2022,40.6
 Uruguay,URY,2023,40.9
+Uruguay,URY,2024,40
 Uzbekistan,UZB,1998,44.1
 Uzbekistan,UZB,2000,35.9
 Uzbekistan,UZB,2002,33
@@ -2297,6 +2378,8 @@ Uzbekistan,UZB,2003,35.2
 Uzbekistan,UZB,2021,32.9
 Uzbekistan,UZB,2022,31.2
 Uzbekistan,UZB,2023,34.5
+Uzbekistan,UZB,2024,34.6
+Uzbekistan,UZB,2025,32.7
 Vanuatu,VUT,2010,37.4
 Vanuatu,VUT,2019,32.3
 "Venezuela, RB",VEN,1981,55.6
