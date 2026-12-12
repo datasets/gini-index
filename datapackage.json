@@ -1,5 +1,5 @@
 {
-  "description": "The repository of the data package of the GINI Index",
+  "description": "The US is the most unequal country in the G7, with a Gini index of 42 against about 32 in France and Britain; Colombia, Brazil and southern Africa are more unequal still. World Bank Gini estimates for about 170 countries from 1963 to 2025, where 0 means everyone has the same income and 100 means one person has it all.",
   "homepage": "https://github.com/gsilvapt/gini-index",
   "licenses": [
     {
@@ -15,7 +15,7 @@
     }
   ],
   "name": "gini-index",
-  "title": "Historic values of the GINI Index",
+  "title": "Income Inequality by Country (Gini Index)",
   "version": "0.1.0",
   "resources": [
     {
@@ -26,6 +26,16 @@
       "path": "data/gini-index.csv",
       "schema": {
         "fields": [
+          {
+            "name": "Country Name",
+            "description": "Country name",
+            "type": "string"
+          },
+          {
+            "name": "Country Code",
+            "description": "ISO 3166-1 alpha-3 country code",
+            "type": "string"
+          },
           {
             "name": "Year",
             "description": "Date in the form of %Y",
@@ -95,5 +105,147 @@
     "refresh": "quarterly",
     "workflow": ".github/workflows/actions.yml"
   },
-  "status": "monitored"
+  "status": "monitored",
+  "views": [
+    {
+      "name": "latest-selected",
+      "title": "The US is the most unequal country in the G7",
+      "description": "Gini index of income (or consumption) inequality, latest year available for each country; 0 is perfect equality.",
+      "resourceName": "gini-index",
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "filter": {
+              "field": "Country Code",
+              "oneOf": [
+                "ZAF",
+                "COL",
+                "BRA",
+                "MEX",
+                "TUR",
+                "USA",
+                "CHN",
+                "ITA",
+                "DEU",
+                "GBR",
+                "JPN",
+                "FRA",
+                "CAN",
+                "SWE"
+              ]
+            }
+          },
+          {
+            "calculate": "toNumber(datum.Value)",
+            "as": "Gini index"
+          },
+          {
+            "calculate": "toNumber(datum.Year)",
+            "as": "year_num"
+          },
+          {
+            "filter": "isValid(datum['Gini index'])"
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "r"
+              }
+            ],
+            "sort": [
+              {
+                "field": "year_num",
+                "order": "descending"
+              }
+            ],
+            "groupby": [
+              "Country Code"
+            ]
+          },
+          {
+            "filter": "datum.r == 1"
+          },
+          {
+            "calculate": "datum['Country Name'] == 'Turkiye' ? 'Turkey' : datum['Country Name']",
+            "as": "Country"
+          },
+          {
+            "calculate": "format(datum['Gini index'], '.0f') + ' (' + datum.year_num + ')'",
+            "as": "label"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "Country",
+            "type": "nominal",
+            "sort": {
+              "field": "Gini index",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "title": null
+            }
+          },
+          "x": {
+            "field": "Gini index",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                0,
+                60
+              ]
+            },
+            "axis": {
+              "title": "Gini index, latest year (0 = everyone equal)"
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "color": "#111827"
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "Country",
+                  "type": "nominal"
+                },
+                {
+                  "field": "Gini index",
+                  "type": "quantitative",
+                  "format": ".1f"
+                },
+                {
+                  "field": "year_num",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "label"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
 }
