@@ -61,13 +61,18 @@
         "fields": [
           {
             "name": "Country Index",
-            "description": "Sequential country index for chart grouping",
+            "description": "Row number, countries in alphabetical order",
             "type": "number"
           },
           {
             "name": "Value",
             "description": "Value of the GINI Index",
             "type": "number"
+          },
+          {
+            "name": "Country Name",
+            "description": "Country name",
+            "type": "string"
           }
         ],
         "missingValues": [
@@ -84,13 +89,18 @@
         "fields": [
           {
             "name": "Country Index",
-            "description": "Sequential country index for chart grouping",
+            "description": "Row number, countries in alphabetical order",
             "type": "number"
           },
           {
             "name": "Value",
             "description": "Value of the GINI Index",
             "type": "number"
+          },
+          {
+            "name": "Country Name",
+            "description": "Country name",
+            "type": "string"
           }
         ],
         "missingValues": [

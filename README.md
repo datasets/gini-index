@@ -7,6 +7,10 @@ The US is the most unequal country in the G7, with a Gini index of 42 against ab
 The data that is contained in the `gini-index.csv` file, under `/data` was
 retrieved from [the World Bank](http://data.worldbank.org/indicator/SI.POV.GINI).
 
+The files `gini-index-2014.csv` and `gini-index-2015.csv` hold the same values for those two years only, one row per country.
+
+The World Bank publishes this data under CC BY 4.0. Some countries measure income and others consumption, which usually gives a lower figure, so compare across countries with care.
+
 ## Preparation
 
 Run the requirements through `pip` in order to install all required packages to run the script.

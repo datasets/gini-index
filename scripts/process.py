@@ -62,6 +62,12 @@ def process_population_data(filename, output_file):
     df.to_csv(output_file, index=False)
     print(f"Processed data saved to {output_file}")
 
+    # One-year extracts, rebuilt with the main file so that they cannot fall behind it
+    for year in (2014, 2015):
+        extract = df[df['Year'] == year].reset_index(drop=True)
+        extract.insert(0, 'Country Index', extract.index + 1)
+        extract[['Country Index', 'Value', 'Country Name']].to_csv(f'data/gini-index-{year}.csv', index=False)
+
 # Example usage
 if __name__ == "__main__":
     download_zip_file()
