@@ -22,7 +22,7 @@
       "bytes": 30723,
       "format": "csv",
       "mediatype": "text/csv",
-      "name": "gini-index",
+      "name": "gini-index-by-country",
       "path": "data/gini-index.csv",
       "schema": {
         "fields": [
@@ -121,7 +121,7 @@
       "name": "latest-selected",
       "title": "The US is the most unequal country in the G7",
       "description": "Gini index of income (or consumption) inequality, latest year available for each country; 0 is perfect equality.",
-      "resourceName": "gini-index",
+      "resourceName": "gini-index-by-country",
       "specType": "vega-lite",
       "spec": {
         "width": "container",
