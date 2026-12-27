@@ -3,9 +3,9 @@
   "homepage": "https://github.com/gsilvapt/gini-index",
   "licenses": [
     {
-      "name": "CC-BY-4.0",
-      "title": "Creative Commons Attribution 4.0 International",
-      "path": "https://creativecommons.org/licenses/by/4.0/"
+      "name": "odc-pddl",
+      "title": "Open Data Commons Public Domain Dedication and Licence (PDDL)",
+      "path": "http://opendatacommons.org/licenses/pddl/"
     }
   ],
   "sources": [
