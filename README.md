@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/gini-index"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-The US is the most unequal country in the G7, with a Gini index of 42 against about 32 in France and Britain; Colombia, Brazil and southern Africa are more unequal still. World Bank Gini estimates for about 170 countries, for the years each has a survey between 1963 and 2025, where 0 means everyone has the same income and 100 means one person has it all.
+The US is the most unequal country in the G7, with a Gini index of 42 against about 32 in France and Britain; Colombia, Brazil and southern Africa are more unequal still. World Bank Gini estimates for about 170 countries, going back as far as 1963, where 0 means everyone has the same income and 100 means one person has it all.
 
 ## Data
 
