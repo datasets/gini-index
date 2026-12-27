@@ -36,4 +36,4 @@ https://datahub.io/core/gini-index
 
 All data is licensed under the Open Data Commons Public Domain Dedication and License. All code is licensed under the MIT/BSD license.
 
-Note that while no credit is formally required a link back or credit to Rufus Pollock and the Open Knowledge Foundation is much appreciated.
+The World Bank publishes its estimates under CC BY 4.0, which asks you to credit it. A link back or credit to Rufus Pollock and the Open Knowledge Foundation is also much appreciated.
